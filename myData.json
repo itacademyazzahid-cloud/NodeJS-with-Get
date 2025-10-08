@@ -1,0 +1,40 @@
+{
+    "students": [
+        {
+            "studentId": "S001",
+            "studentName": "Alice",
+            "lastName": "Smith",
+            "age": 18,
+            "major": "Computer Science",
+            "grades": {
+                "math": 90,
+                "physics": 85,
+                "chemistry": 92
+            }
+        },
+        {
+            "studentId": "S002",
+            "studentName": "Bob",
+            "lastName": "Johnson",
+            "age": 19,
+            "major": "Electrical Engineering",
+            "grades": {
+                "math": 88,
+                "physics": 91,
+                "chemistry": 87
+            }
+        },
+        {
+            "studentId": "S003",
+            "studentName": "Charlie",
+            "lastName": "Brown",
+            "age": 17,
+            "major": "Biology",
+            "grades": {
+                "math": 78,
+                "physics": 82,
+                "chemistry": 95
+            }
+        }
+    ]
+}
